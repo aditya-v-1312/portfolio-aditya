@@ -1,36 +1,111 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aditya Chandiramani – Portfolio
 
-## Getting Started
+A clean, minimalist portfolio built with **Next.js**, **TypeScript**, and **Tailwind CSS**.
 
-First, run the development server:
+This project showcases my background, experience, skills, and projects while emphasizing simplicity, performance, and readability.
+
+## 🚀 Features
+
+- Minimalist responsive design
+- About Me section
+- Professional Experience
+- Skills overview
+- Contact page
+- Footer
+- Built with modern web technologies
+
+## 🛠️ Tech Stack
+
+- Next.js
+- TypeScript
+- Tailwind CSS
+- React
+
+## 📂 Project Structure
+
+```text
+app/
+├── about/
+├── contact/
+├── experience/
+├── projects/
+├── skills/
+├── layout.tsx
+└── page.tsx
+
+components/
+public/
+styles/
+```
+
+## 📸 Sections
+
+- Home
+- About
+- Experience
+- Skills
+- Projects
+- Contact
+
+## 💼 Professional Experience
+
+- Founder — BIZENIX
+- Data Analyst Intern — BONAF
+- Data Analyst Intern — SkillFied
+- Supply Chain Intern — Basant Nihalani & Co.
+- Logistics Intern — SOCOTRANS
+- Business & Logistics Intern — Ste Topchine SARLU
+
+## 📬 Contact
+
+**Email**
+
+aditya@bizenix.in
+
+**GitHub**
+
+https://github.com/aditya-v-1312
+
+**LinkedIn**
+
+https://www.linkedin.com/in/adityachandiramani
+
+## 🖥️ Running Locally
+
+Clone the repository
+
+```bash
+git clone https://github.com/aditya-v-1312/portfolio-typescript-trial.git
+```
+
+Navigate into the project
+
+```bash
+cd portfolio-typescript-trial
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser at:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📄 License
 
-## Learn More
+This project is open source and available under the MIT License.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Made with ❤️ by **Aditya Chandiramani**

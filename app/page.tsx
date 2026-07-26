@@ -6,18 +6,27 @@ export default function Home() {
       </h1>
 
       <p className="text-xl font-bold mb-8 text-gray-600 border-l-2 border-black pl-4">
-        Data Analyst | Fintech | Trilingual (EN/FR/HI)
+        | Data Science | AI | Full-Stack Development |
       </p>
 
       <div className="space-y-6 text-lg leading-relaxed">
         <p>
-          I translate messy real-world data into actionable decisions. With a
-          background spanning India, Congo, and remote fintech markets, I
-          specialize in extracting value from complex financial datasets.
+          I translate messy real-world data into actionable decisions. With
+          experience spanning India, the Republic of the Congo, and remote
+          fintech environments, I enjoy solving business problems through data,
+          automation, and software development.
         </p>
+
         <p>
-          Currently pursuing a BSc in Management & Data Analysis at IIT Madras
-          alongside a BCA at Navrachana University.
+          I'm currently pursuing a BS in Data Science at IIT Madras alongside a
+          Bachelor of Computer Applications at Navrachana University, combining
+          analytical thinking with modern software engineering.
+        </p>
+
+        <p>
+          Beyond academics, I build full-stack web applications, develop
+          AI-powered business solutions through BIZENIX, and continuously
+          explore technologies that create meaningful business impact.
         </p>
       </div>
 
@@ -28,6 +37,7 @@ export default function Home() {
         >
           LEARN MORE
         </a>
+
         <a
           href="/contact"
           className="px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors"
