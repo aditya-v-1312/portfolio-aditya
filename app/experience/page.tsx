@@ -10,7 +10,6 @@ export default function Experience() {
         "Collaborated with French-speaking teams in a multinational business environment.",
       ],
     },
-
     {
       role: "Logistics Intern",
       company: "SOCOTRANS (Congo)",
@@ -21,7 +20,6 @@ export default function Experience() {
         "Worked entirely in French while coordinating international logistics activities.",
       ],
     },
-
     {
       role: "Supply Chain Intern",
       company: "Basant Nihalani And Co. (Vadodara)",
@@ -32,7 +30,6 @@ export default function Experience() {
         "Contributed to supply chain optimization and strategic planning.",
       ],
     },
-
     {
       role: "Data Analyst Intern",
       company: "BONAF (Remote)",
@@ -43,7 +40,6 @@ export default function Experience() {
         "Translated raw data into actionable business recommendations.",
       ],
     },
-
     {
       role: "Data Analyst Intern",
       company: "SkillFied Mentor (Remote)",
@@ -54,7 +50,6 @@ export default function Experience() {
         "Delivered insights that supported data-driven decision making.",
       ],
     },
-
     {
       role: "Founder",
       company: "BIZENIX",
@@ -66,4 +61,43 @@ export default function Experience() {
       ],
     },
   ];
+
+  return (
+    <main className="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-4xl mx-auto">
+        <h1 className="text-3xl font-bold text-gray-900 mb-8 text-center">
+          Professional Experience
+        </h1>
+        <div className="space-y-6">
+          {experiences.map((exp, index) => (
+            <div
+              key={index}
+              className="bg-white shadow-md rounded-lg p-6 border border-gray-200"
+            >
+              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center mb-4">
+                <div>
+                  <h2 className="text-xl font-semibold text-gray-800">
+                    {exp.role}
+                  </h2>
+                  <p className="text-md font-medium text-gray-600">
+                    {exp.company}
+                  </p>
+                </div>
+                <span className="text-sm font-semibold text-gray-500 mt-2 sm:mt-0 bg-gray-100 px-3 py-1 rounded-full w-fit">
+                  {exp.date}
+                </span>
+              </div>
+              <ul className="list-disc list-inside space-y-2 text-gray-700">
+                {exp.points.map((point, idx) => (
+                  <li key={idx} className="text-sm leading-relaxed">
+                    {point}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+    </main>
+  );
 }
