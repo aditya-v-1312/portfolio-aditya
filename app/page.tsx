@@ -1,3 +1,5 @@
+import React from "react";
+
 export default function Home() {
   return (
     <div className="max-w-2xl">
@@ -8,6 +10,13 @@ export default function Home() {
       <p className="text-xl font-bold mb-8 text-gray-600 border-l-2 border-black pl-4">
         | Data Science | AI | Full-Stack Development |
       </p>
+      <img
+        src="/random.jpg"
+        alt="Portfolio"
+        width={400}
+        height={300}
+        className="w-12 h-12 object-cover rounded-full"
+      />
 
       <div className="space-y-6 text-lg leading-relaxed">
         <p>
